@@ -34,7 +34,10 @@
       "name": "Antriksh Cloud",
       "legalName": "Antriksh Cloud Private Limited",
       "url": "https://www.antriksh.cloud/",
-      "logo": "https://www.antriksh.cloud/assets/img/icon-512.png"
+      "logo": "https://www.antriksh.cloud/assets/img/icon-512.png",
+      "sameAs": [
+        "https://www.linkedin.com/company/antriksh-cloud/"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -110,13 +113,15 @@
     <a class="brand" href="/" aria-label="Antriksh Cloud home">
       <img src="/assets/img/antriksh-cloud-logo.svg" alt="Antriksh Cloud" width="156" height="63">
     </a>
-    <nav class="site-nav" aria-label="Main">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul>
         <li><a href="/campus/">Campus</a></li>
         <li><a href="/compute/">Compute</a></li>
         <li><a href="/company/">Company</a></li>
         <li><a href="/careers/">Careers</a></li>
         <li><a href="/contact/">Contact</a></li>
+        <li class="nav-cta"><a class="btn btn-small" href="https://ceo-antriksh.zohobookings.in/abhigyan">Book a call</a></li>
       </ul>
     </nav>
   </div>
@@ -181,6 +186,7 @@
   <div class="wrap">
     <div class="legal">
       <div>
+        <p class="tagline">AI data centres for India.</p>
         <p class="strong">Antriksh Cloud Private Limited</p>
         <p>CIN U62011UT2024PTC017416</p>
         <p>Registered office: 3/3 Chander Puri, Roorkee, Uttarakhand 247667, India</p>
@@ -197,6 +203,7 @@
       <li><a href="/partners/">Partners and vendors</a></li>
       <li><a href="/media/">Media</a></li>
       <li><a href="/contact/">Contact</a></li>
+      <li><a href="https://www.linkedin.com/company/antriksh-cloud/" rel="me">LinkedIn</a></li>
       <li><a href="/privacy/">Privacy</a></li>
       <li><a href="/terms/">Terms</a></li>
       <li>&copy; 2027 Antriksh Cloud Private Limited</li>
@@ -206,6 +213,8 @@
 
 <script>
 (function () {
+  var mb = document.querySelector('.menu-btn'), nav = document.getElementById('site-nav');
+  if (mb && nav) mb.addEventListener('click', function () { var o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o ? 'true' : 'false'); });
   var els = document.querySelectorAll('.reveal');
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (still || !('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('in'); }); return; }

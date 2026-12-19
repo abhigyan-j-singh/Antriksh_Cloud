@@ -242,3 +242,38 @@ p { margin: 0 0 1rem; }
 .facts-table th { width: 34%; color: var(--navy); font-weight: 600; }
 .card h3 a { text-decoration: none; }
 .prose ol { padding-left: 1.25rem; }
+
+/* Header: menu button on phones, call button on desktop */
+.btn-small { padding: 0.55rem 1rem; font-size: 0.9375rem; background: var(--navy); color: #FFFFFF; }
+.btn-small:hover { background: var(--blue); color: #FFFFFF; }
+.site-nav a[aria-current="page"] { color: var(--blue); box-shadow: inset 0 -2px 0 var(--blue); }
+.site-nav .nav-cta a { box-shadow: none; color: #FFFFFF; padding: 0.55rem 1rem; }
+.menu-btn { display: none; }
+@media (max-width: 47.99rem) {
+  .js .menu-btn { display: inline-flex; align-items: center; font: inherit; font-weight: 600; color: var(--navy); background: var(--surface); border: 1px solid var(--rule); border-radius: 999px; padding: 0.5rem 1rem; cursor: pointer; }
+  .js .site-nav { display: none; width: 100%; }
+  .js .site-nav.open { display: block; }
+  .site-nav ul { flex-direction: column; gap: 0; padding: 0.25rem 0 0.5rem; }
+  .site-nav li { border-top: 1px solid var(--surface); }
+  .site-nav a { display: block; padding: 0.8rem 0; font-size: 1.0625rem; }
+  .site-nav a[aria-current="page"] { box-shadow: none; }
+  .site-nav .nav-cta { border-top: 0; padding-top: 0.75rem; }
+  .site-nav .nav-cta a { display: inline-flex; }
+  .site-header .brand img { width: 128px; height: auto; }
+}
+@media (min-width: 48rem) { .site-nav ul { align-items: center; } }
+
+/* Compact status tiles on phones */
+@media (max-width: 40rem) {
+  .status { gap: 0.5rem; }
+  .status li { padding: 0.7rem 0.9rem; }
+}
+
+/* Inner page heroes: same night grid as home, softer */
+.page-hero { background: var(--ink); }
+.page-hero::before { content: ""; position: absolute; inset: 0; background: url(/assets/img/hero-night-grid-720.webp) center / cover no-repeat; opacity: 0.35; }
+.page-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(11, 26, 51, 0.95) 0%, rgba(19, 41, 75, 0.75) 60%, rgba(19, 41, 75, 0.45) 100%); }
+.page-hero .wrap { position: relative; z-index: 1; }
+@media (min-width: 48rem) { .page-hero { padding: 4.5rem 0 4rem; } }
+
+.site-footer .tagline { color: #FFFFFF; font-size: 1.125rem; font-weight: 700; margin-bottom: 0.75rem; }
