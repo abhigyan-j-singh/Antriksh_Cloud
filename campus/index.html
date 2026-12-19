@@ -201,9 +201,24 @@
       </div>
       <div class="cards">
         <div class="card reveal"><span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg></span><h3>Power</h3><p>Designed for a 400 kV grid connection with two independent substations, battery storage, and redundancy at every level.</p></div>
-        <div class="card reveal"><span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span><h3>Hardware</h3><p>Designed for NVIDIA Blackwell class liquid cooled systems. We own and run GPU capacity on our campus.</p></div>
+        <div class="card reveal"><span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span><h3>Hardware</h3><p>Designed for NVIDIA Blackwell class liquid cooled systems. We host and operate GPU capacity on our campus.</p></div>
         <div class="card reveal"><span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-gauge"/></svg></span><h3>Efficiency</h3><p>Designed for a PUE under 1.2. PUE is total facility power divided by the power used by the computers. 1.0 would mean no overhead at all.</p></div>
       </div>
+      <figure class="diagram reveal">
+        <h3>How the campus is designed to get its power</h3>
+        <p>Designed for a 400 kV grid connection with two independent substations, battery storage, and redundancy at every level.</p>
+        <div class="scroll"><svg viewBox="0 0 880 240" role="img" aria-labelledby="pow-t" font-family="Inter, sans-serif">
+          <title id="pow-t">Concept diagram: a 400 kV grid connection feeds two independent substations, which feed battery storage and then the liquid cooled AI halls</title>
+          <defs><marker id="parr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3965A6"/></marker></defs>
+          <rect x="20" y="80" width="170" height="80" rx="14" fill="#EEF1F5"/><text x="105.0" y="116.0" text-anchor="middle" font-size="16" font-weight="700" fill="#13294B">400 kV grid</text><text x="105.0" y="136.0" text-anchor="middle" font-size="13" fill="#5B6B82">connection</text>
+          <rect x="262" y="25" width="170" height="70" rx="14" fill="#EEF1F5"/><text x="347.0" y="56.0" text-anchor="middle" font-size="16" font-weight="700" fill="#13294B">Substation A</text><text x="347.0" y="76.0" text-anchor="middle" font-size="13" fill="#5B6B82">independent</text>
+          <rect x="262" y="145" width="170" height="70" rx="14" fill="#EEF1F5"/><text x="347.0" y="176.0" text-anchor="middle" font-size="16" font-weight="700" fill="#13294B">Substation B</text><text x="347.0" y="196.0" text-anchor="middle" font-size="13" fill="#5B6B82">independent</text>
+          <rect x="502" y="80" width="160" height="80" rx="14" fill="#EEF1F5"/><text x="582.0" y="116.0" text-anchor="middle" font-size="16" font-weight="700" fill="#13294B">Battery</text><text x="582.0" y="136.0" text-anchor="middle" font-size="13" fill="#5B6B82">storage</text>
+          <rect x="702" y="70" width="160" height="100" rx="14" fill="#13294B"/><text x="782.0" y="116.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">AI halls</text><text x="782.0" y="136.0" text-anchor="middle" font-size="13" fill="#FFFFFF">liquid cooled</text>
+          <path d="M190 120 C230 120 230 60 262 60" fill="none" stroke="#3965A6" stroke-width="3" marker-end="url(#parr)"/><path d="M190 120 C230 120 230 180 262 180" fill="none" stroke="#3965A6" stroke-width="3" marker-end="url(#parr)"/><path d="M432 60 C470 60 470 120 502 120" fill="none" stroke="#3965A6" stroke-width="3" marker-end="url(#parr)"/><path d="M432 180 C470 180 470 120 502 120" fill="none" stroke="#3965A6" stroke-width="3" marker-end="url(#parr)"/><path d="M662 120 H702" fill="none" stroke="#3965A6" stroke-width="3" marker-end="url(#parr)"/>
+        </svg></div>
+        <figcaption>Concept diagram, simplified. Final design may change.</figcaption>
+      </figure>
       <figure class="diagram reveal">
         <h3>How the campus is designed to cool</h3>
         <p>Designed to cool with canal water that passes through sealed heat exchangers and goes back to the canal. No water is consumed.</p>

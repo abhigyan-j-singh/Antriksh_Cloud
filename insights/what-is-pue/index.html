@@ -156,6 +156,18 @@
       <p>PUE = total facility energy ÷ IT equipment energy.</p>
       <p>Total facility energy is everything the site uses: computers, cooling, lighting, power conversion losses. IT equipment energy is what the servers, storage and network use. Both are measured over the same period, usually a year.</p>
       <p>Example: if a data centre uses 12 MWh in total and its computers use 10 MWh, its PUE is 1.2. The extra 2 MWh goes mostly to cooling and power losses.</p>
+      <figure class="chart">
+        <svg viewBox="0 0 540 150" role="img" aria-labelledby="pue-t" font-family="Inter, sans-serif">
+          <title id="pue-t">Example: total facility energy 12 MWh, of which 10 MWh goes to the computers and 2 MWh to cooling and power losses. PUE equals 12 divided by 10, which is 1.2.</title>
+          <rect x="20" y="40" width="400" height="44" rx="4" fill="#4A77FD"/>
+          <rect x="422" y="40" width="78" height="44" rx="4" fill="#A9C0F5"/>
+          <text x="220" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Computers: 10 MWh</text>
+          <text x="461" y="30" text-anchor="middle" font-size="13" fill="#13294B">Overhead: 2 MWh</text>
+          <path d="M20 100 v8 H500 v-8" fill="none" stroke="#5B6B82" stroke-width="1.5"/>
+          <text x="260" y="132" text-anchor="middle" font-size="15" font-weight="600" fill="#13294B">Total 12 MWh ÷ computers 10 MWh = PUE 1.2</text>
+        </svg>
+        <figcaption>Worked example. Overhead is mostly cooling and power conversion losses.</figcaption>
+      </figure>
 
       <h2>Who defines it</h2>
       <p>The Green Grid, an industry group, introduced PUE in 2007. It is now an international standard, <a href="https://www.iso.org/standard/63451.html">ISO/IEC 30134-2:2016</a>.</p>

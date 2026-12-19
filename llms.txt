@@ -6,6 +6,7 @@ Notes for interpreting this site:
 - "Designed to" and "expected to" describe plans, not finished work.
 - The site is selected and feasibility is done. Later phases are in design.
 - We are working toward NVIDIA Cloud Partner status. We are not yet an NVIDIA Cloud Partner.
+- Our cloud is designed to serve AI inference and sovereign AI customers who need confidential computing. "Designed to" means planned.
 - Images labelled "Concept" are illustrations, not photographs.
 
 ## Key pages
