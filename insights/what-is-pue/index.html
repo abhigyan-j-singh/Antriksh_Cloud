@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is PUE in a data centre? | Antriksh Cloud</title>
+<meta name="description" content="PUE, power usage effectiveness, is total facility power divided by the power used by the computers. Here is what it means and why lower is better.">
+<link rel="canonical" href="https://www.antriksh.cloud/insights/what-is-pue/">
+<meta name="theme-color" content="#13294B">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antriksh Cloud">
+<meta property="og:title" content="What is PUE in a data centre? | Antriksh Cloud">
+<meta property="og:description" content="PUE, power usage effectiveness, is total facility power divided by the power used by the computers. Here is what it means and why lower is better.">
+<meta property="og:url" content="https://www.antriksh.cloud/insights/what-is-pue/">
+<meta property="og:image" content="https://www.antriksh.cloud/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.antriksh.cloud/#organization",
+      "name": "Antriksh Cloud",
+      "legalName": "Antriksh Cloud Private Limited",
+      "url": "https://www.antriksh.cloud/",
+      "logo": "https://www.antriksh.cloud/assets/img/icon-512.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.antriksh.cloud/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "What is PUE in a data centre?",
+          "item": "https://www.antriksh.cloud/insights/what-is-pue/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "What is PUE in a data centre?",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@id": "https://www.antriksh.cloud/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.antriksh.cloud/#organization"
+      },
+      "mainEntityOfPage": "https://www.antriksh.cloud/insights/what-is-pue/"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a good PUE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lower is better. 1.0 is the theoretical best. Our campus is designed for a PUE under 1.2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is PUE measured over a year?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. A yearly figure smooths out changes in weather and load."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PUE include water use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Water use is measured separately, with WUE."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 14l4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Antriksh Cloud home">
+      <img src="/assets/img/antriksh-cloud-logo.svg" alt="Antriksh Cloud" width="156" height="63">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="/campus/">Campus</a></li>
+        <li><a href="/compute/">Compute</a></li>
+        <li><a href="/company/">Company</a></li>
+        <li><a href="/careers/">Careers</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <ol class="crumbs"><li><a href="/">Home</a></li><li><a href="/insights/">Insights</a></li><li aria-current="page">What is PUE in a data centre?</li></ol>
+      <h1 id="page-title">What is PUE in a data centre?</h1>
+      <p class="lede">PUE, or power usage effectiveness, is total data centre power divided by the power used by the computers. A PUE of 1.0 would mean every unit of power reaches the computers. Lower is better.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <p class="updated">By Antriksh Cloud. Published 1 January 2027.</p>
+      <h2>How PUE is calculated</h2>
+      <p>PUE = total facility energy ÷ IT equipment energy.</p>
+      <p>Total facility energy is everything the site uses: computers, cooling, lighting, power conversion losses. IT equipment energy is what the servers, storage and network use. Both are measured over the same period, usually a year.</p>
+      <p>Example: if a data centre uses 12 MWh in total and its computers use 10 MWh, its PUE is 1.2. The extra 2 MWh goes mostly to cooling and power losses.</p>
+
+      <h2>Who defines it</h2>
+      <p>The Green Grid, an industry group, introduced PUE in 2007. It is now an international standard, <a href="https://www.iso.org/standard/63451.html">ISO/IEC 30134-2:2016</a>.</p>
+
+      <h2>Why it matters for AI data centres</h2>
+      <p>AI systems use a lot of power, and almost all of it turns into heat. Cooling that heat is the biggest overhead in most data centres. Liquid cooling moves heat more efficiently than air, which helps keep PUE low.</p>
+
+      <h2>What PUE does not measure</h2>
+      <ul>
+        <li>It does not say how efficient the computers themselves are.</li>
+        <li>It does not measure water use. That has a separate metric, WUE.</li>
+        <li>It does not say where the power comes from.</li>
+      </ul>
+
+      <h2>Antriksh Cloud's target</h2>
+      <p>Our first campus near New Delhi is designed for a PUE under 1.2. See <a href="/campus/">the campus</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="label">FAQ</p>
+        <h2 id="faq-title">Questions</h2>
+      </div>
+      <div class="faq">
+        <details open><summary>What is a good PUE?</summary><p>Lower is better. 1.0 is the theoretical best. Our campus is designed for a PUE under 1.2.</p></details>
+        <details><summary>Is PUE measured over a year?</summary><p>Usually, yes. A yearly figure smooths out changes in weather and load.</p></details>
+        <details><summary>Does PUE include water use?</summary><p>No. Water use is measured separately, with WUE.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="legal">
+      <div>
+        <p class="strong">Antriksh Cloud Private Limited</p>
+        <p>CIN U62011UT2024PTC017416</p>
+        <p>Registered office: 3/3 Chander Puri, Roorkee, Uttarakhand 247667, India</p>
+      </div>
+      <div>
+        <p>Phone: <a href="tel:+917090152557">+91 70901 52557</a></p>
+        <p>Email: <a href="mailto:info@antriksh.cloud">info@antriksh.cloud</a></p>
+        <p>Grievance and queries: Abhigyan J Singh, <a href="mailto:ceo@antriksh.cloud">ceo@antriksh.cloud</a></p>
+      </div>
+    </div>
+    <ul class="links">
+      <li><a href="/company/">Company</a></li>
+      <li><a href="/insights/">Insights</a></li>
+      <li><a href="/partners/">Partners and vendors</a></li>
+      <li><a href="/media/">Media</a></li>
+      <li><a href="/contact/">Contact</a></li>
+      <li><a href="/privacy/">Privacy</a></li>
+      <li><a href="/terms/">Terms</a></li>
+      <li>&copy; 2027 Antriksh Cloud Private Limited</li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var els = document.querySelectorAll('.reveal');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still || !('IntersectionObserver' in window)) { els.forEach(function (el) { el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -10% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>

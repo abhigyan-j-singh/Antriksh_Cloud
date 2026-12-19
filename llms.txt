@@ -1,0 +1,21 @@
+# Antriksh Cloud
+
+> Antriksh Cloud builds liquid cooled AI data centres and GPU cloud capacity in India. Our first campus is near New Delhi. It starts with 3 MW, then a 50 MW first building, and is designed to grow to 500 MW.
+
+Notes for interpreting this site:
+- "Designed to" and "expected to" describe plans, not finished work.
+- The site is selected and feasibility is done. Later phases are in design.
+- We are working toward NVIDIA Cloud Partner status. We are not yet an NVIDIA Cloud Partner.
+- Images labelled "Concept" are illustrations, not photographs.
+
+## Key pages
+- [Home](https://www.antriksh.cloud/): what Antriksh Cloud does and where it fits in AI
+- [Campus](https://www.antriksh.cloud/campus/): site, phases, power, cooling and hardware
+- [Compute](https://www.antriksh.cloud/compute/): GPU capacity, your own models, AI inference
+- [Company](https://www.antriksh.cloud/company/): founder, team experience, memberships
+- [Careers](https://www.antriksh.cloud/careers/): where we are hiring and how to apply
+- [Partners and vendors](https://www.antriksh.cloud/partners/): where we buy and how to register
+- [Media kit](https://www.antriksh.cloud/media/): boilerplate, fact sheet, logo files
+- [What is PUE?](https://www.antriksh.cloud/insights/what-is-pue/)
+- [Canal water cooling explained](https://www.antriksh.cloud/insights/canal-water-cooling/)
+- [Contact](https://www.antriksh.cloud/contact/): book a call, email, phone and company details
